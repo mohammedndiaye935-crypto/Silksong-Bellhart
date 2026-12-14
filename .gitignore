@@ -1,0 +1,14 @@
+research/
+test-bin/
+dist/
+*.log
+*.zip
+*.dll
+*.pdb
+*.exe
+*.progress.json
+*.checks
+*.dat
+.vs/
+.idea/
+.vscode/
